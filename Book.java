@@ -24,5 +24,3 @@ public class Book extends LibraryItem implements Borrowable {
     @Override
     public boolean search(String keyword) {
         return getTitle().toLowerCase().contains(keyword.toLowerCase());
-    }
-}

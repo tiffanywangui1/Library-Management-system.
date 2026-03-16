@@ -1,15 +1,42 @@
-   public abstract class Person {
-    private String name; // Encapsulation: private attribute
-    private int id;
+public class Person {
+    private String name;
+    private String email;
+    private String phoneNumber;
 
-    public Person(String name, int id) {
-        this.name = name; // Use of 'this'
-        this.id = id;
+    // Constructor
+    public Person(String name, String email, String phoneNumber) {
+        this.name = name;
+        this.email = email;
+        this.phoneNumber = phoneNumber;
     }
 
-    // Getters and Setters
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
+    // Getters
+    public String getName() {
+        return name;
+    }
 
-    public abstract void performDuty(); // Abstract method
-}
+    public String getEmail() {
+        return email;
+    }
+
+    public String getPhoneNumber() {
+        return phoneNumber;
+    }
+
+    // Setters
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public void setPhoneNumber(String phoneNumber) {
+        this.phoneNumber = phoneNumber;
+    }
+
+    // Behavior: Display person details
+    @Override
+    public String toString() {
+        return "Name: "

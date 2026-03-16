@@ -18,4 +18,3 @@ public class Main {
             System.out.println("Found match for 'Java' in titles.");
         }
     }
-}
