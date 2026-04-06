@@ -1,0 +1,2 @@
+Java Programming,James Gosling,300
+Python Basics,Guido van Rossum,250

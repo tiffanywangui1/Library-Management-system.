@@ -25,3 +25,14 @@ public class LibraryApp {
         }
     }
 }
+public static void main(String[] args) {
+    LibrarySystem system = new LibrarySystem();
+    
+    // Load the data as soon as the app opens
+    system.loadBooks(); 
+
+    // ... your menu and librarian logic ...
+
+    // Save the data before closing
+    system.saveBooks(); 
+}
